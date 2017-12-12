@@ -9,19 +9,22 @@ There are various libraries to implement CoAP based on different programming lan
 * nCoap (Java based)
 and much more
 
-## Advantages
+**It has many features :** 
 - Overhead and parsing complexity.
 - URI and content-type support.
 - Support for the discovery of resources provided by known CoAP services.
 - Simple subscription for a resource, and resulting push notifications.
 - Simple caching based on max-age.
+
+## Advantages
 - It uses minimal resources, so it is a good option for low-power sensors. 
 - Since it uses UDP, it also can run on top of packet-based technologies such as SMS, and messages can be marked confirmable or nonconfirmable to work with QoS. 
 - Datagram Transport Layer Security (DTLS) can be used for encryption.
 
 ## Disadvantages
 - It is a one-to-one protocol, so broadcast capabilities are not native to the protocol.
-** NOTE :** This is eliminated in MQTT but then it doesn't have so many advantages.
+
+**NOTE :** This is eliminated in MQTT but then it doesn't have so many advantages and features.
 
 
 
