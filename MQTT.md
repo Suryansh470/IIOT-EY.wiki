@@ -1,3 +1,4 @@
+Maintained by : [Suryansh Agarwal](https://github.com/Suryansh470)
 # MQTT (Message Queuing Telemetry Transport)
 MQTT (MQ Telemetry Transport or Message Queuing Telemetry Transport) is an ISO standard publish-subscribe-based messaging protocol. It works on top of the TCP/IP protocol. It is designed for connections with remote locations where a "small code footprint" is required or the network bandwidth is limited. The publish-subscribe messaging pattern requires a message broker.
 
