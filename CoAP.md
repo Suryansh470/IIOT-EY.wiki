@@ -1,8 +1,11 @@
 Maintained by : [Suryansh Agarwal](https://github.com/Suryansh470)
 # CoAP (Constrained Application Protocol)
 Constrained Application Protocol (CoAP) is a specialized Internet Application Protocol for constrained devices, as defined in RFC 7228. It enables those constrained devices called "nodes" to communicate with the wider Internet using similar protocols. 
+
 CoAP is a service layer protocol (lightweight) that is intended for use in resource-constrained internet devices, such as wireless sensor network nodes. CoAP is designed to easily translate to HTTP for simplified integration with the web, while also meeting specialized requirements such as multicast support, very low overhead, and simplicity.
+
 CoAP can run on most devices that support UDP or a UDP analogue.
+
 There are various libraries to implement CoAP based on different programming languages :
 * CoAPthon (Python based)
 * libcoap (C based)
