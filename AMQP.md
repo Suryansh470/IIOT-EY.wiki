@@ -1,7 +1,9 @@
 Maintained By : [Suryansh Agarwal](https://github.com/Suryansh470)
 # AMQP (Advanced Message Queuing Protocol)
 The Advanced Message Queuing Protocol (AMQP) is an open standard application layer protocol for message-oriented middleware. The defining features of AMQP are message orientation, queuing, routing (including point-to-point and publish-and-subscribe), reliability and security.
+
 AMQP mandates the behaviour of the messaging provider and client to the extent that implementations from different vendors are interoperable, in the same way as SMTP, HTTP, FTP, etc. have created interoperable systems.
+
 Unlike JMS, which defines an API and a set of behaviors that a messaging implementation must provide, AMQP is a wire-level protocol. A wire-level protocol is a description of the format of the data that is sent across the network as a stream of bytes. 
 
 It can be implemented in various ways : 
