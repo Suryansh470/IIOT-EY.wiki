@@ -21,3 +21,5 @@ $ brew install node
 ```
 
 > HomeBrew must be pre-installed in your machine. 
+
+You can also refer to these [instructions](https://github.com/Azure/iothub-explorer/blob/master/readme.md)
