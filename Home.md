@@ -1,6 +1,9 @@
 Maintained by : [Suryansh Agarwal](https://github.com/Suryansh470)
 
-# Index
+# Welcome to IIOT wiki 
+This wiki is updated regularly by the [Suryansh Agarwal](https://github.com/Suryansh470). Using this wiki, you may get a better grasp of our code and and the theory behind IoT. Here is a list of ideas that we are currently working on. In case, you wish to contribute to them or notice any mistakes, kindly let me know!
+
+## Index
 
 1. __For Theory and Back End Things__
    - [IoT (Internet of Things)](https://github.com/Suryansh470/IIOT-EY/wiki/IoT)
@@ -8,3 +11,8 @@ Maintained by : [Suryansh Agarwal](https://github.com/Suryansh470)
        * [MQTT](https://github.com/Suryansh470/IIOT-EY/wiki/MQTT)
        * [CoAP](https://github.com/Suryansh470/IIOT-EY/wiki/CoAP)
        * [AMQP](https://github.com/Suryansh470/IIOT-EY/wiki/AMQP)
+2. __Setting up the Environment__
+3.__Tutorials__
+4.__Understanding the code__
+5. [Running the Repository]()
+6. [Common Errors Encountered]()
