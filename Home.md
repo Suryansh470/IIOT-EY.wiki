@@ -8,6 +8,7 @@ This wiki is updated regularly by the [Suryansh Agarwal](https://github.com/Sury
 1. __For Theory and Back End Things__
    - [Industry 4.0](https://github.com/Suryansh470/IIOT-EY/wiki/Industry-4.0)
    - [IoT (Internet of Things)](https://github.com/Suryansh470/IIOT-EY/wiki/IoT)
+       * [Digital Twins](https://github.com/Suryansh470/IIOT-EY/wiki/Digital-Twins)
    - [Communication Protocols](https://github.com/Suryansh470/IIOT-EY/wiki/Communication-Protocols)
        * [MQTT](https://github.com/Suryansh470/IIOT-EY/wiki/MQTT)
        * [CoAP](https://github.com/Suryansh470/IIOT-EY/wiki/CoAP)
