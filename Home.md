@@ -13,7 +13,7 @@ This wiki is updated regularly by the [Suryansh Agarwal](https://github.com/Sury
        * [AMQP](https://github.com/Suryansh470/IIOT-EY/wiki/AMQP)
 2. __Setting up the Environment__
    - [IoTHub-Explorer](https://github.com/Suryansh470/IIOT-EY/wiki/Iothub-explorer)
-   - [Visual Studio Code]()
+   - [Setting up Visual Studio Code](https://github.com/Suryansh470/IIOT-EY/wiki/Visual-Studio-Code)
 3. __Tutorials__
    -
 4. __Understanding the code__
