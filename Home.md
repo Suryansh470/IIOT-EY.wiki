@@ -1,6 +1,6 @@
 Maintained by : [Suryansh Agarwal](https://github.com/Suryansh470)
 
-# Welcome to IIOT wiki 
+# Welcome to IIoT wiki 
 This wiki is updated regularly by the [Suryansh Agarwal](https://github.com/Suryansh470). Using this wiki, you may get a better grasp of our code and and the theory behind IoT. Here is a list of ideas that we are currently working on. In case, you wish to contribute to them or notice any mistakes, kindly let me know!
 
 ## Index
