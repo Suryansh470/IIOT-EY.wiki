@@ -6,6 +6,7 @@ This wiki is updated regularly by the [Suryansh Agarwal](https://github.com/Sury
 ## Index
 
 1. __For Theory and Back End Things__
+   - [Industry 4.0](https://github.com/Suryansh470/IIOT-EY/wiki/Industry-4.0)
    - [IoT (Internet of Things)](https://github.com/Suryansh470/IIOT-EY/wiki/IoT)
    - [Communication Protocols](https://github.com/Suryansh470/IIOT-EY/wiki/Communication-Protocols)
        * [MQTT](https://github.com/Suryansh470/IIOT-EY/wiki/MQTT)
