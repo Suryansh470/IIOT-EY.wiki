@@ -11,6 +11,7 @@ This wiki is updated regularly by the [Suryansh Agarwal](https://github.com/Sury
        * [MQTT](https://github.com/Suryansh470/IIOT-EY/wiki/MQTT)
        * [CoAP](https://github.com/Suryansh470/IIOT-EY/wiki/CoAP)
        * [AMQP](https://github.com/Suryansh470/IIOT-EY/wiki/AMQP)
+   - [Microsoft Azure](https://github.com/Suryansh470/IIOT-EY/wiki/Microsoft-Azure)
    - [Microsoft Azure IoT Hub](https://github.com/Suryansh470/IIOT-EY/wiki/Microsoft-Azure-IoT-Hub)
 2. __Setting up the Environment__
    - [IoTHub-Explorer](https://github.com/Suryansh470/IIOT-EY/wiki/Iothub-explorer)
