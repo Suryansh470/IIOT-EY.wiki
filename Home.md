@@ -22,7 +22,8 @@ This wiki is updated regularly by the [Suryansh Agarwal](https://github.com/Sury
    - [Setting up IoT Hub in VS Code](https://github.com/Suryansh470/IIOT-EY/wiki/IoT-hub-in-VS-Code)
 3. __Tutorials__
    - [Getting Started With Azure](https://github.com/Suryansh470/IIOT-EY/wiki/Getting-started-with-Azure)
-   - [Getting started with IoT Hub in Azure]()
+   - [Getting started with IoT Hub in Azure](https://github.com/Suryansh470/IIOT-EY/wiki/Getting-started-with-IoT-Hub-in-Azure)
+   - [Linking Storage account with IoT Hub]()
 4. __Understanding the code__
    -
 5. [Running the Repository]()
