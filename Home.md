@@ -23,6 +23,7 @@ This wiki is updated regularly by [Suryansh Agarwal](https://github.com/Suryansh
 3. __Tutorials__
    - [Getting Started With Azure](https://github.com/Suryansh470/IIOT-EY/wiki/Getting-started-with-Azure)
    - [Getting started with IoT Hub in Azure](https://github.com/Suryansh470/IIOT-EY/wiki/Getting-started-with-IoT-Hub-in-Azure)
+   - [IoTHub Explorer Commands](https://github.com/Suryansh470/IIOT-EY/wiki/IoTHub-Explorer-Commands)
    - [Linking Storage account with IoT Hub](https://github.com/Suryansh470/IIOT-EY/wiki/Linking-Storage-Account-with-Azure-IoT-Hub)
 4. __Understanding the code__
    -
