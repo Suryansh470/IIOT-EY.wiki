@@ -25,6 +25,7 @@ This wiki is updated regularly by [Suryansh Agarwal](https://github.com/Suryansh
    - [Getting started with IoT Hub in Azure](https://github.com/Suryansh470/IIOT-EY/wiki/Getting-started-with-IoT-Hub-in-Azure)
    - [IoTHub Explorer Commands](https://github.com/Suryansh470/IIOT-EY/wiki/IoTHub-Explorer-Commands)
    - [Linking Storage account with IoT Hub](https://github.com/Suryansh470/IIOT-EY/wiki/Linking-Storage-Account-with-Azure-IoT-Hub)
+   - [Visualising Real Time Data Through Azure Web Apps](https://github.com/Suryansh470/IIOT-EY/wiki/Visualising-Real-Time-Data-through-Azure-Web-Apps)
 4. __Understanding the code__
    -
 5. [Running the Repository]()
