@@ -13,7 +13,7 @@ This wiki is updated regularly by [Suryansh Agarwal](https://github.com/Suryansh
        * [MQTT](https://github.com/Suryansh470/IIOT-EY/wiki/MQTT)
        * [CoAP](https://github.com/Suryansh470/IIOT-EY/wiki/CoAP)
        * [AMQP](https://github.com/Suryansh470/IIOT-EY/wiki/AMQP)
-   - Security Methods/Layers
+   - __Security Methods/Layers__
        * [SAS (Shared Access Signature)](https://github.com/Suryansh470/IIOT-EY/wiki/SAS-(Shared-Access-Signature))
        * [X.509 Certification](https://github.com/Suryansh470/IIOT-EY/wiki/X.509-Certification)
    - [Microsoft Azure](https://github.com/Suryansh470/IIOT-EY/wiki/Microsoft-Azure)
