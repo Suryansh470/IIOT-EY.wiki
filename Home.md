@@ -32,4 +32,3 @@ This wiki is updated regularly by [Suryansh Agarwal](https://github.com/Suryansh
 4. __Understanding the code__
    -
 5. [Running the Repository]()
-6. [Common Errors Encountered]()
