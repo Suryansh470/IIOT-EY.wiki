@@ -30,6 +30,7 @@ This wiki is updated regularly by [Suryansh Agarwal](https://github.com/Suryansh
    - [IoTHub Explorer Commands](https://github.com/Suryansh470/IIOT-EY/wiki/IoTHub-Explorer-Commands)
    - [Linking Storage account with IoT Hub](https://github.com/Suryansh470/IIOT-EY/wiki/Linking-Storage-Account-with-Azure-IoT-Hub)
    - [Visualising Real Time Data Through Azure Web Apps](https://github.com/Suryansh470/IIOT-EY/wiki/Visualising-Real-Time-Data-through-Azure-Web-Apps)
+   - [Connecting Raspberry Pi to Azure IoT Hub](https://github.com/Suryansh470/IIOT-EY/wiki/Connecting-Raspberry-Pi-to-IoT-Hub)
 4. __Understanding the code__
    -
 5. [Running the Repository]()
