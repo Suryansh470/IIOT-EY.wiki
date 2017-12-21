@@ -6,4 +6,4 @@ We will be using Logic Apps and Service Bus to check if the message properties h
 
 To set up Alerts and Mailing service through SMTP, follow below instructions : [Setting up Alerts and SMTP service](https://docs.microsoft.com/en-us/azure/iot-hub/iot-hub-monitoring-notifications-with-azure-logic-apps)
 
-> Note : The UCL or LCL alert is added in the message properties from the device client app running on the connected device or in the establish_connection script in case of simulated device.
+__Note : The UCL or LCL alert is added in the message properties from the device client app running on the connected device or in the establish_connection script in case of simulated device.__
