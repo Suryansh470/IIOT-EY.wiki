@@ -16,7 +16,7 @@ This wiki is updated regularly by [Suryansh Agarwal](https://github.com/Suryansh
    - __Security Methods/Layers__
        * [SAS (Shared Access Signature)](https://github.com/Suryansh470/IIOT-EY/wiki/SAS-(Shared-Access-Signature))
        * [X.509 Certification](https://github.com/Suryansh470/IIOT-EY/wiki/X.509-Certification)
-   - [SMTP (Simple Mail Transfer Protocol](https://github.com/Suryansh470/IIOT-EY/wiki/SMTP-(Simple-Mail-Transfer-Protocol))
+   - [SMTP (Simple Mail Transfer Protocol)](https://github.com/Suryansh470/IIOT-EY/wiki/SMTP-(Simple-Mail-Transfer-Protocol))
    - [Microsoft Azure](https://github.com/Suryansh470/IIOT-EY/wiki/Microsoft-Azure)
    - [Microsoft Azure IoT Hub](https://github.com/Suryansh470/IIOT-EY/wiki/Microsoft-Azure-IoT-Hub)
    - [Microsoft Azure IoT Suite](https://github.com/Suryansh470/IIOT-EY/wiki/Microsoft-Azure-IoT-Suite)
