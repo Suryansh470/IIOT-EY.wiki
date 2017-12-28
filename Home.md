@@ -34,4 +34,4 @@ This wiki is updated regularly by [Suryansh Agarwal](https://github.com/Suryansh
    - [Connecting Raspberry Pi to Azure IoT Hub](https://github.com/Suryansh470/IIOT-EY/wiki/Connecting-Raspberry-Pi-to-IoT-Hub)
 4. __Understanding the code__
    -
-5. [Running the Repository]()
+5. [Running the Repository](https://github.com/Suryansh470/IIOT-EY/wiki/Running-the-Repository-through-Azure-Services)
