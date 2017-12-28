@@ -1,7 +1,7 @@
 Maintained by : [Suryansh Agarwal](https://github.com/Suryansh470)
 # Running the Repository through Azure Services
 To run the repository successfully and in an easy way, we are going to take the advantage of Azure services like InternetOfThings, Enterprise Integration, Web + Mobile etc. We will make instances of these services and then configure them according to our needs and then run them with all the scripts that we have got. 
-> To make instances of the services or host the code on Azure services, instructions are already provided in the tutorials section of the wiki. Here, we will just discuss the sequential order. 
+> To make instances of the services or host the code on Azure services, instructions are already provided in the tutorials section of the wiki. Here, we will just discuss the sequential order of their execution. 
 
 * Make an instance of ```InternetOfThings > IoT hub``` in Azure and make 3 simulated devices(temperature sensor, vibration sensor, current sensor) in it. 
 * Note down there connection strings and update them in the shell script file ```establish_connection.sh``` so that when you run it the connections are established and fake data is input.
