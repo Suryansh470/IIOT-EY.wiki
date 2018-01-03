@@ -1,5 +1,5 @@
 Maintained by : [Suryansh Agarwal](https://github.com/Suryansh470)
-#Establish_connection Scripts
+# Establish_connection Scripts
 These scripts are written in Node.js programming language and basically establish connection through protocol libraries, client libraries and message libraries. Instances of each of the libraries are created and then used through the input device connection string generated in the hub. They establish a successful connection and then we use the ```setInterval()``` method in Node.js to send messages to the IoT Hub every 2000 milliseconds / 2 seconds. 
 
 The fake data generation script is the first argument of the setInterval method besides 2000 being the second argument. Inside the data generation scripts, we actually create data around a mean with some finite standard deviation i.e. in the range ```(Mean - Deviation, Mean + Deviation)```. This is done by using the ```Math.random()``` method along with some mathematical operators. Along with the data generation further properties can also be added inside the message being sent to the IoT cloud. 
