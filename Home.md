@@ -36,4 +36,5 @@ This wiki is updated regularly by [Suryansh Agarwal](https://github.com/Suryansh
    - [Establish_connection scripts](https://github.com/Suryansh470/IIOT-EY/wiki/Establish_connection-scripts)
    - [Shell Scripting and Multithreading](https://github.com/Suryansh470/IIOT-EY/wiki/Shell-Scripting-and-Multithreading)
    - [Data Generation and Connection Establishment](https://github.com/Suryansh470/IIOT-EY/wiki/Data-Generation-and-Connection-Establishment)
+   - [Raspberry Pi Client](https://github.com/Suryansh470/IIOT-EY/wiki/Raspberry-Pi-Client)
 5. [Running the Repository](https://github.com/Suryansh470/IIOT-EY/wiki/Running-the-Repository-through-Azure-Services)
