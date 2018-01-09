@@ -33,7 +33,7 @@ This wiki is updated regularly by [Suryansh Agarwal](https://github.com/Suryansh
    - [Setting up Alerts and Alert Emails through Azure Logic Apps and Service Bus](https://github.com/Suryansh470/IIOT-EY/wiki/Setting-up-Alerts-and-Alert-Emails-through-Azure-Logic-Apps-and-Service-Bus)
    - [Connecting Raspberry Pi to Azure IoT Hub](https://github.com/Suryansh470/IIOT-EY/wiki/Connecting-Raspberry-Pi-to-IoT-Hub)
 4. __Understanding the code__
-   - [Establish_connection scripts](https://github.com/Suryansh470/IIOT-EY/wiki/Establish_connection-scripts)
+   - [Establish_connection Scripts](https://github.com/Suryansh470/IIOT-EY/wiki/Establish_connection-scripts)
    - [Shell Scripting and Multithreading](https://github.com/Suryansh470/IIOT-EY/wiki/Shell-Scripting-and-Multithreading)
    - [Data Generation and Connection Establishment](https://github.com/Suryansh470/IIOT-EY/wiki/Data-Generation-and-Connection-Establishment)
    - [Generating Dynamic Graphs](https://github.com/Suryansh470/IIOT-EY/wiki/Generating-Dynamic-Graphs)
